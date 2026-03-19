@@ -1,0 +1,4 @@
+Host jenkins
+  HostName <jenkins-host-or-ip>
+  Port 2222
+  User <your-username>
